@@ -50,6 +50,7 @@ class Ghostscript < Formula
   depends_on "little-cms2"
   depends_on "openjpeg"
   depends_on "tesseract"
+  depends_on "libx11"
 
   uses_from_macos "expat"
 
@@ -78,7 +79,6 @@ class Ghostscript < Formula
       --disable-gtk
       --with-system-libtiff
       --without-versioned-path
-      --without-x
     ]
 
     # Set the correct library install names so that `brew` doesn't need to fix them up later.
