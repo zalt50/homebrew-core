@@ -17,8 +17,6 @@ class Ghostscript < Formula
     end
   end
 
-  no_autobump! because: :incompatible_version_format
-
   bottle do
     manifest_sha256 "0d6c4a4308279e75c953f32ecadb13d45e03ac4d19712648004e4ee02087600d"
     sha256 arm64_golden_gate: "29373baa35ee45df8ece92966fce9ec9080182e190042672cd11cae818e95eee"
